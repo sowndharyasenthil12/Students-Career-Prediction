@@ -1,2 +1,2 @@
-# Students-Career-Prediction
+# Java Projects
 Students Career Prediction  in Java
